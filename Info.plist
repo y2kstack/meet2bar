@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDisplayName</key>
+	<string>Meet2Bar</string>
+	<key>CFBundleExecutable</key>
+	<string>Meet2Bar</string>
+	<key>CFBundleIdentifier</key>
+	<string>in.its-jp.meet2bar</string>
+	<key>CFBundleName</key>
+	<string>Meet2Bar</string>
+	<key>LSMinimumSystemVersion</key>
+	<string>13.0</string>
+	<key>LSUIElement</key>
+	<true/>
+	<key>NSCameraUsageDescription</key>
+	<string>Detects when the OBSBOT camera is plugged in</string>
+</dict>
+</plist>

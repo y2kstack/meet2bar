@@ -1,0 +1,14 @@
+# build output
+Meet2Bar
+Meet2Bar.app/
+*.o
+cli/meet2ctl
+
+# OBSBOT SDK (proprietary, download it from OBSBOT)
+*.dylib
+libdev_*/
+
+# junk
+.DS_Store
+.kilo/
+.vscode/
